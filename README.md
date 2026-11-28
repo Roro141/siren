@@ -16,6 +16,15 @@ The laptop is only a relay. The phone page does the UI and speech.
 
 ---
 
+## Website (sirenize.us)
+
+The public product site for Sirenize is at **[sirenize.us](https://sirenize.us)**. Its code lives in a separate repo, [sarahkhan06/sirenize](https://github.com/sarahkhan06/sirenize), under `site/`. It's a single static page (`index.html`, `styles.css`, `main.js`) with no build step, deployed on Vercel.
+
+- Preview it locally: `python3 -m http.server 4173 --directory site`, then open `http://localhost:4173`.
+- The "Want a demo?" contact email is `CONTACT.email` at the top of `site/main.js`.
+
+---
+
 ## Current version: Arduino UNO Q (`unoq/`)
 
 Everything runs on one **Arduino UNO Q** on a power bank. No laptop is needed. The top-level files are the original Mega + laptop version, kept as a backup.

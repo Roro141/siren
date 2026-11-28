@@ -1,6 +1,6 @@
 # Sirenize: head-tilt communication (formerly SOMEBODY)
 
-> 🏆 **Winner: Best Project Built with ElevenLabs** (Devpost)
+> 🏆 **Winner: Best Project Built with ElevenLabs** ([Devpost](https://devpost.com/software/maplab))
 
 A head-worn tilt sensor lets someone pick and speak a phrase with no hands and no voice of their own:
 
